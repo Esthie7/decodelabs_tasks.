@@ -1,0 +1,16 @@
+From: IT Security <helpdesk@company-security.example>
+Subject: Action Required - Password Expires Soon
+
+Dear Employee,
+
+Your password will expire soon.
+
+Please review the password reset request using the link below:
+
+https://company-security.example/reset
+
+If you did not request this change, contact the official help desk through
+the company directory.
+
+Regards,
+IT Security

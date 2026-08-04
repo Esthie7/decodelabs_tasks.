@@ -1,0 +1,14 @@
+From: Sarah Lee <sarah.lee@company.example>
+Subject: Q3 Project Status Update - No Immediate Action
+
+Hello Team,
+
+Please review the attached Q3 project status document when convenient.
+No immediate action is required.
+
+If you have any questions, contact me through the company directory.
+
+Regards,
+Sarah Lee
+
+Attachment: Q3_Status.pdf

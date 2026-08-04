@@ -1,0 +1,21 @@
+From: Microsoft Security <security@microsoft-support-secure.example>
+Subject: URGENT - Your Account Will Be Suspended Within 24 Hours
+
+Dear User,
+
+Unusual activity was detected on your Microsoft account.
+
+You must verify your account immediately.
+If you do not complete the verification within 24 hours,
+your account will be suspended.
+
+Click here:
+
+http://microsoft.com.account-security.login-update.example/verify
+
+Open the attached verification file:
+
+Verification_Account.html
+
+Regards,
+Microsoft Security Team

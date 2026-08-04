@@ -1,0 +1,11 @@
+From: Google Account Recovery <recovery@google-account-alert.example>
+Subject: Immediate Action Required - Secure Your Account
+
+A new sign-in attempt was detected.
+
+Scan the QR code immediately to secure your account.
+
+Failure to complete this action may result in account suspension.
+
+Regards,
+Google Account Recovery
